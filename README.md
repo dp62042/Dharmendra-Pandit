@@ -1,92 +1,21 @@
-<div align="center">
+# 💫 About Me:
+- I’m currently working on **AI/ML Projects, MERN Stack Applications, DevOps Projects, and Python Development**<br><br>- I’m looking to collaborate on **Open Source, AI/ML, DevOps, Python, and Full-Stack MERN Projects**<br><br>- I’m looking for help with **Kubernetes, Terraform, AWS, MLOps, and System Design**<br><br>- I’m currently learning **DevOps, Kubernetes, Terraform, AWS, CI/CD, MLOps, and Advanced Machine Learning**<br><br>- Ask me about **Python, MERN Stack, Docker, GitHub Actions, MongoDB, AI/ML, REST APIs, and Linux**<br><br>- Fun fact: **I enjoy turning ideas into real-world projects and believe the best way to learn is by building.**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=4000&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&height=80&lines=👨‍💻+Hi,+I'm+Dharmendra+Pandit;🚀+Full-Stack+Developer;📱+React+Native+Developer;☕+Java+DSA+Enthusiast;🤖+Generative+AI+Builder;💼+Open+to+Opportunities" />
 
-### 🚀 Crafting Scalable Apps • Building AI-Powered Solutions  
-📍 Jaipur, Rajasthan, India 🌍  
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dharmendra-pandit1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dharmendra193728@gmail.com) 
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-v1-azure-xi.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/dharmendra-pandit)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:dharmendra193728@gmail.com)
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=dharmendra-pandit&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=dharmendra-pandit&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=dharmendra-pandit&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
-
-</div>
-
----
-
-# 👨‍💻 Dharmendra Pandit | MERN Stack Developer | Generative AI Developer
-
-I am **Dharmendra Pandit**, a passionate **Full-Stack Developer** skilled in **MERN Stack, React Native, Java (DSA), FastAPI, and Generative AI**.  
-I love building **real-world applications, AI assistants, and scalable systems**.
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=dharmendra-pandit&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
+[![](https://komarev.com/ghpvc/?username=dharmendra-pandit&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🚀 Featured Projects
-
-### 🤖 AI Assistant (LLM + Voice + Automation)
-- Built an intelligent assistant using **LLMs + Ollama + FastAPI**
-- Supports **voice commands, automation, and real-time responses**
-- Can open apps, assist in tasks, and integrate with APIs  
-- Tech: Python, FastAPI, Ollama, LLM APIs, Web Speech API  
-
----
-
-### 🛒 MERN E-Commerce App
-- Full-stack e-commerce platform with **authentication & payments**
-- Features: Product listing, cart system, secure checkout  
-- Tech: MongoDB, Express, React, Node.js  
-
----
-
-### 📱 Xtress Quiz Mobile App
-- Cross-platform quiz app with **real-time leaderboard**
-- Features: Performance tracking, modern UI  
-- Tech: React Native, Firebase  
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Development
-- MERN Stack (MongoDB, Express, React, Node.js)  
-- React Native (Mobile Apps)  
-- FastAPI & Backend Systems  
-- Java (DSA & Problem Solving)  
-
-### 🤖 AI / GenAI
-- LLMs (Ollama, OpenAI APIs)  
-- LangChain  
-- AI Automation  
-
-### 🧰 Tools & Platforms
-- Git & GitHub  
-- Vercel, Firebase, Render  
-- Postman  
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-
-<img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" height="180"/>
-
-</div>
-
----
-
-## 🎯 What I Do
-
-```javascript
-const dharmendra = {
-  role: "Full-Stack Developer & Generative AI Builder",
-  specialization: ["MERN Stack", "React Native", "Java DSA", "GenAI"],
-  building: ["AI Assistants", "Full-Stack Apps", "Mobile Applications"],
-  learning: ["Advanced AI Systems", "System Design", "Scalable Architecture"],
-  goal: "To become a top Software Engineer & build impactful AI products",
-  availableFor: ["Internships", "Freelance Projects", "Collaborations"]
-};
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
